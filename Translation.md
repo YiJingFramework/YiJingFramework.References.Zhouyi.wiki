@@ -12,15 +12,21 @@ Zhouyi zhouyi2 = new Zhouyi(translationFileStream);
 
 Properties of the hexagrams and trigrams provided by `Zhouyi` with different translations will have different values. But the same hexagrams and trigrams will still be compared equal, regardless of these translation-based properties.
 
-In this way, you can easily modify the texts or names as you want, or even provide a translation in your language.
+By customize the translation file, you can easily modify the texts or names as you like, or even provide a translation in your language.
 
-The translation file will only be read in the constructor, so it can be immediately disposed after initializing `Zhouyi`, and the instance of `Zhouyi` should be saved and reused since repeatedly reading a translation is a cost of time.
+The translation file will only be used in the constructor, so it can be immediately disposed after initializing `Zhouyi`, and the instance of `Zhouyi` should be saved and reused since repeatedly reading a translation could be a cost of time.
 
 # Translation File
 
+The translation files can be downloaded [here](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.translations.git).
+
+We will appreciate it if you can help provide and correct the translations. Feel free to contact us in [Issues](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.translations/issues) and [new pull requests](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.translations/pulls) for the translations.
+
+A chinese translation is attached in the zip file of the translation file packer, you can just edit it to make your own translation. Comments and trailing commas are accepted.
+
 # Translation File Packer
 
-The translation file packer, which can be found in the [Releases](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi/releases), may help you minimize your translation file by removing the comments and useless characters, as well as check whether there are missing items or other mistakes in your translation.
+The translation file packer, which can be found in the [Releases](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi/releases), may help minimize the translation file by removing the comments and useless characters, as well as check whether there are missing items or other mistakes in the translation file.
 
 The packer is built against .NET 5, which means that it almost support every system, but you have to install its runtime first.
 
