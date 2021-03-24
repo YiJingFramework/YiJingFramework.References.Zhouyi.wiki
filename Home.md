@@ -4,4 +4,6 @@ Welcome to the `YiJingFramework.References.Zhouyi` wiki!
 
 This package makes it easier to derive from a painting and compare two paintings.
 
-[Here](./Examples) is also a quick guide to this package.
+[Here](./Translation) to learn about the translation.
+
+[Here](./Use-Cases) are some use cases of this package.
