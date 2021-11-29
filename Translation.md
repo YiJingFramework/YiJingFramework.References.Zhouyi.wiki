@@ -28,7 +28,7 @@ A chinese translation is attached in the zip file of the translation file packer
 
 The translation file packer, which can be found in the [Releases](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi/releases), may help minimize the translation file by removing the comments and useless characters, as well as check whether there are missing items or other mistakes in the translation file.
 
-The packer is built against .NET 5, which means that it almost support every system, but you have to install its runtime first.
+The packer is built against .NET 6 (used to be .NET 5), which means that it almost support every system, but you have to install its runtime first.
 
 To use the packer, just enter `dotnet TranslationFilePacker.dll <InputFile> <OutputFile>` in a command-line shell. For example, `dotnet TranslationFilePacker.dll mytranslation.json out.json` will try packing the `mytranslation.json` in this current directory and write into `out.json`.
 
