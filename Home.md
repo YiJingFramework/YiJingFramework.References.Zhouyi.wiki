@@ -4,7 +4,7 @@ Welcome to the `YiJingFramework.References.Zhouyi` wiki!
 
 `YiJingFramework.References.Zhouyi` 是 `YiJingFramework` 系列库中的一个包。
 
-此包提供了《周易》卦爻辞查询的支持。
+此包允许你获取《周易》卦的名字卦爻辞等。
 
 [这里](./Translation)介绍了有关“翻译”的事项（中文也属“翻译”）。
 
@@ -14,7 +14,7 @@ Welcome to the `YiJingFramework.References.Zhouyi` wiki!
 
 `YiJingFramework.References.Zhouyi` is one of the packages in `YiJingFramework` library (group).
 
-This package provides support for the query of the hexagrams' text in Zhouyi.
+This package allows you to get a hexagram with its name, text and more in Zhouyi.
 
 [Here](./Translation) to learn about translation.
 
